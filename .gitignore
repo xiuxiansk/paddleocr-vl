@@ -1,0 +1,30 @@
+logs
+__pycache__
+
+# Python and local tooling
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.env
+.vscode/
+
+# Downloaded model weights and hub caches
+models/
+
+# Generated OCR artifacts
+*.ocr/
+*.ocr.md
+*.ocr.manifest.json
+*.official/
+
+# Temporary and OS files
+*.tmp
+*.log
+*.activity
+*.busy.*
+.DS_Store
+Thumbs.db
